@@ -30,8 +30,23 @@ const [tasks, setTasks] = useState([
 ]);
 const [title , setTitle] = useState("");
 const [priority , setPriority] = useState("Medium");
-const [filtrer , setFiltrer] = useState("All");
+const [filtre , setFiltre] = useState("All");
+ function addTask(){
+    if(title.trim() === "")return;
+    const newTask ={
+      id:Date.now(),
+      title:title,
+      category:"General",
+      priority:priority,
+    };
 
+    setTasks([...taks,newtask]);
+    setTitle("");
+    setPriority("Meduim");
+  }
+  function filteredTasks = tasks.filter((task)=>{
+    if (filter === "All)")
+  })
     return(
         <div className="bg-amber-50 p-4 rounded-lg shadow-md">
             <h2 className="text-xl font-semibold mb-4">Task List</h2>
